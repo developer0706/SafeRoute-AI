@@ -1,0 +1,6 @@
+{
+  "name": "SafeRoute AI",
+  "description": "Because getting there safely matters more than getting there first. Accessible, hazard-aware walking routes tailored to your mobility profile.",
+  "requestFramePermissions": ["geolocation", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
